@@ -72,17 +72,6 @@ Sou graduanda em **Engenharia de Software pela UTFPR-CP** e exploro desenvolvime
   </tr>
 </table>
 
-## ◆ Estatísticas do GitHub
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sabrinascq&show_icons=true&include_all_commits=true&bg_color=170B2E&title_color=E9D5FF&text_color=C9D1D9&icon_color=E879F9&border_color=A855F7" alt="Estatísticas do GitHub de Sabrina" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabrinascq&layout=compact&langs_count=6&bg_color=170B2E&title_color=E9D5FF&text_color=C9D1D9&border_color=A855F7" alt="Linguagens mais usadas por Sabrina" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sabrinascq&bg_color=0D1117&color=E879F9&line=A855F7&point=F5D0FE&area=true&hide_border=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Gráfico de atividade de contribuições de Sabrina" width="100%" />
-</p>
-
-<p align="center">
-  <em>Construindo, aprendendo e compartilhando, um commit de cada vez.</em>
+  <img src="./assets/rodape.svg" alt="Obrigada pela visita! Construindo, aprendendo e compartilhando, um commit de cada vez." width="100%" />
 </p>
