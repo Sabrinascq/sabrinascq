@@ -33,13 +33,13 @@ Sou graduanda em **Engenharia de Software pela UTFPR-CP** e exploro desenvolvime
 ## ◆ Tecnologias
 
 <p align="center">
-  <img src="./assets/tecnologias.svg" alt="JavaScript, HTML, CSS, React, Node.js, Python, Java, C, PostgreSQL, MongoDB e Docker" width="760" />
+  <img src="./assets/tecnologias.svg" alt="JavaScript, HTML, CSS, React, Node.js, Python, Java, C, PostgreSQL, MongoDB e Docker" width="640" />
 </p>
 
 ## ◆ Ferramentas
 
 <p align="center">
-  <img src="./assets/ferramentas.svg" alt="VS Code, Git, GitHub, Trello, Figma e Docker Compose" width="760" />
+  <img src="./assets/ferramentas.svg" alt="VS Code, Git, GitHub, Trello, Figma e Docker Compose" width="640" />
 </p>
 
 ## ◆ Interesses e fundamentos
